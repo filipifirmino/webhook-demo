@@ -1,0 +1,15 @@
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\bin\Debug\net9.0\WebHookDemo.Application.deps.json
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\bin\Debug\net9.0\WebHookDemo.Application.dll
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\bin\Debug\net9.0\WebHookDemo.Application.pdb
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\bin\Debug\net9.0\WebHookDemo.Domain.dll
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\bin\Debug\net9.0\WebHookDemo.Domain.pdb
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\obj\Debug\net9.0\WebHookDemo.Application.csproj.AssemblyReference.cache
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\obj\Debug\net9.0\WebHookDemo.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\obj\Debug\net9.0\WebHookDemo.Application.AssemblyInfoInputs.cache
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\obj\Debug\net9.0\WebHookDemo.Application.AssemblyInfo.cs
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\obj\Debug\net9.0\WebHookDemo.Application.csproj.CoreCompileInputs.cache
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\obj\Debug\net9.0\WebHookD.051A6F83.Up2Date
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\obj\Debug\net9.0\WebHookDemo.Application.dll
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\obj\Debug\net9.0\refint\WebHookDemo.Application.dll
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\obj\Debug\net9.0\WebHookDemo.Application.pdb
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Application\obj\Debug\net9.0\ref\WebHookDemo.Application.dll

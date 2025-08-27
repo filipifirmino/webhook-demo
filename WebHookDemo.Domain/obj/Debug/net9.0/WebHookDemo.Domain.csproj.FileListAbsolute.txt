@@ -1,0 +1,11 @@
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Domain\bin\Debug\net9.0\WebHookDemo.Domain.deps.json
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Domain\bin\Debug\net9.0\WebHookDemo.Domain.dll
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Domain\bin\Debug\net9.0\WebHookDemo.Domain.pdb
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Domain\obj\Debug\net9.0\WebHookDemo.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Domain\obj\Debug\net9.0\WebHookDemo.Domain.AssemblyInfoInputs.cache
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Domain\obj\Debug\net9.0\WebHookDemo.Domain.AssemblyInfo.cs
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Domain\obj\Debug\net9.0\WebHookDemo.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Domain\obj\Debug\net9.0\WebHookDemo.Domain.dll
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Domain\obj\Debug\net9.0\refint\WebHookDemo.Domain.dll
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Domain\obj\Debug\net9.0\WebHookDemo.Domain.pdb
+C:\Users\Filipi\RiderProjects\webhook\webhook-demo\WebHookDemo.Domain\obj\Debug\net9.0\ref\WebHookDemo.Domain.dll
